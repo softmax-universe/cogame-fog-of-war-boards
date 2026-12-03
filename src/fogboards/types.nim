@@ -83,7 +83,7 @@ proc defaultGameConfig*(): GameConfig =
     plySpacingSeconds: 0,
     turnDelayMs: 250,
     playerConnectTimeoutSeconds: 180,
-    model: "anthropic/claude-haiku-4.5",
+    model: "anthropic/claude-haiku-5.5",
     maxOutputTokens: 900,
     llmTimeoutSeconds: 30
   )
